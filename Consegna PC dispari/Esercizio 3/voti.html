@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestione Voti</title>
+    <style>
+        .voto-box {
+            display: inline-block;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 5px;
+            font-size: 20px;
+            min-width: 30px;
+            text-align: center;
+        }
+        #media-container {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="aggiungiVoto()">Aggiungi voto</button>
+    <button onclick="svuotaVoti()">Svuota</button>
+
+    <div id="lista-voti"></div>
+
+    <div id="media-container">
+        Media: <span id="valore-media">0.00</span>
+    </div>
+
+    <script src="voti.js"></script>
+</body>
+</html>
